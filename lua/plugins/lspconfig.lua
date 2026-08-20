@@ -31,32 +31,43 @@ return {
 
 		vim.lsp.config("zuban", {})
 
-		vim.lsp.config("pylsp", {
+		-- vim.lsp.config("pylsp", {
+		-- 	settings = {
+		-- 		pylsp = {
+		-- 			plugins = {
+		-- 				black = { enabled = false },
+		-- 				flake8 = { enabled = false },
+		-- 				autopep8 = { enabled = false },
+		-- 				pycodestyle = { enabled = false },
+		-- 				pyflakes = { enabled = false },
+		-- 				pylint = { enabled = false },
+		-- 				pylsp_mypy = {
+		-- 					enabled = true,
+		-- 					dmypy = true,
+		-- 					report_progress = true,
+		-- 				},
+		-- 				mccabe = { enabled = false },
+		-- 				ruff = { enabled = true, format = { "I" } },
+		-- 				jedi_completion = {
+		-- 					resolve_at_most = 10,
+		-- 				},
+		-- 			},
+		-- 		},
+		-- 	},
+		-- })
+
+		vim.lsp.config("ty", {
 			settings = {
-				pylsp = {
-					plugins = {
-						black = { enabled = false },
-						flake8 = { enabled = false },
-						autopep8 = { enabled = false },
-						pycodestyle = { enabled = false },
-						pyflakes = { enabled = false },
-						pylint = { enabled = false },
-						pylsp_mypy = {
-							enabled = true,
-							dmypy = true,
-							report_progress = true,
-						},
-						mccabe = { enabled = false },
-						ruff = { enabled = true, format = { "I" } },
-						jedi_completion = {
-							resolve_at_most = 10,
-						},
+				ty = {
+					completions = {
+						autoImport = false,
 					},
 				},
 			},
 		})
 
 		vim.lsp.config("ts_ls", {
+			filetypes = { "javascript", "javascriptreact", "typescript", "typescriptreact", "vue" },
 			init_options = {
 				plugins = {},
 			},
@@ -107,7 +118,18 @@ return {
 		})
 
 		vim.lsp.config("zls", {})
-		vim.lsp.enable({ "zuban", "ts_ls", "html", "cssls", "lua_ls", "clangd", "zls" })
+		vim.lsp.enable({
+			"zuban",
+			"ts_ls",
+			"html",
+			"cssls",
+			"lua_ls",
+			"clangd",
+			"zls",
+			"gopls",
+			"templ",
+			"nixd",
+		})
 
 		-- local configs = require("lspconfig.configs")
 		-- if not configs.ty_lsp then

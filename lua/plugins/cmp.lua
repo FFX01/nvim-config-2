@@ -6,6 +6,7 @@ return {
 			sources = {
 				{ name = "nvim_lsp" },
 			},
+			preselect = cmp.PreselectMode.None,
 			mapping = cmp.mapping.preset.insert({
 				["<Tab>"] = cmp.mapping.select_next_item({ behavior = cmp.SelectBehavior.Insert }),
 				["<S-Tab>"] = cmp.mapping.select_prev_item({ behavior = cmp.SelectBehavior.Insert }),

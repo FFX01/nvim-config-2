@@ -17,10 +17,10 @@ vim.keymap.set("n", "Q", "<nop>")
 vim.keymap.set("n", "<leader>ca", 'gg0vG$"+y', { desc = "[Y]ank [A]ll to clipboard" })
 
 -- Split navigation
-vim.keymap.set("n", "<leader><Right>", "<C-w>l", { desc = "Got to next window horizontal" })
-vim.keymap.set("n", "<leader><Left>", "<C-w>h", { desc = "Got to previous window horizontal" })
-vim.keymap.set("n", "<leader><Down>", "<C-w>j", { desc = "Got to next window vertical" })
-vim.keymap.set("n", "<leader><Up>", "<C-w>k", { desc = "Got to previous window vertical" })
+-- vim.keymap.set("n", "<leader><Right>", "<C-w>l", { desc = "Got to next window horizontal" })
+-- vim.keymap.set("n", "<leader><Left>", "<C-w>h", { desc = "Got to previous window horizontal" })
+-- vim.keymap.set("n", "<leader><Down>", "<C-w>j", { desc = "Got to next window vertical" })
+-- vim.keymap.set("n", "<leader><Up>", "<C-w>k", { desc = "Got to previous window vertical" })
 
 -- Commands
 vim.api.nvim_create_user_command("Bda", '%bd|e#|bd#|normal`"', {})

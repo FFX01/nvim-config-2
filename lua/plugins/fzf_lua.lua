@@ -7,6 +7,9 @@ return {
 		local fzf_lua = require("fzf-lua")
 		fzf_lua.setup({
 			fzf_colors = true,
+			marks = {
+				marks = "%a",
+			},
 		})
 
 		fzf_lua.register_ui_select()

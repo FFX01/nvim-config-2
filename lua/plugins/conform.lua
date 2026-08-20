@@ -8,16 +8,23 @@ return {
 			format_on_save = nil,
 			formatters_by_ft = {
 				lua = { "stylua" },
-				python = { "ruff_sort_imports", "black" },
+				python = { "ruff_format", "ruff_sort_imports" },
 				javascript = { "prettier" },
 				typescript = { "prettier" },
 				vue = { "prettier" },
+				go = { "gofmt", "golines" },
+				templ = { "templ" },
+				v = { "v_fmt" },
 			},
 			formatters = {
 				ruff_sort_imports = {
 					command = "ruff",
 					args = { "check", "--select", "I", "--fix", "--exit-zero", "$FILENAME" },
 					stdin = false,
+				},
+				v_fmt = {
+					command = "v",
+					args = { "fmt", "-w" },
 				},
 			},
 		})
